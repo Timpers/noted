@@ -108,6 +108,12 @@ You can modify the following aspects of the application:
 - Verify that the note ranges in the application match your device's capabilities
 - Ensure there are no other applications using your MIDI device
 
+## Proposed beginner curriculum
+
+Noted Learn is a planned guided course, not yet part of the app. See the [36-lesson curriculum and student milestones](./docs/curriculum-plan.md), [product requirements](./docs/curriculum-prd.md) and [implementation checklist](./docs/curriculum-tasks.md).
+
+The proposed course fits a [37-key controller such as the Novation FLkey 37](./docs/curriculum-plan.md#set-up-a-37-key-keyboard) at one octave setting. The current drills do not yet filter notes to the connected keyboard's range or provide piano sound.
+
 ## Future Enhancements
 
 Potential features for future versions:
